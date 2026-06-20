@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional portfolio of Gogineni Abhiram, B.Tech AIML Student specializing in Data Analytics with Python and SQL, seeking the Cognizant GenC Data Analyst role.">
+    <meta name="author" content="Gogineni Abhiram">
+    <meta name="keywords"
+        content="Portfolio, Data Analyst, AIML Student, Python, SQL, Power BI, Excel, Resume, Gogineni Abhiram">
+    <title>Gogineni Abhiram | Data Analytics & AIML Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress-container">
+        <div id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loader-wrapper">
+        <div class="loader-content">
+            <svg class="loader-svg" viewBox="0 0 100 100" width="80" height="80">
+                <circle cx="50" cy="50" r="40" stroke="var(--border-color)" stroke-width="4" fill="none" />
+                <circle class="loader-ring" cx="50" cy="50" r="40" stroke="var(--primary)" stroke-width="6"
+                    stroke-linecap="round" fill="none" />
+                <path d="M 50 25 A 25 25 0 0 1 75 50" stroke="var(--accent)" stroke-width="6" stroke-linecap="round"
+                    fill="none" />
+            </svg>
+            <div class="loader-text">Initializing Dashboard...</div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="navbar" class="navbar-glass">
+        <nav class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo-link">
+                <span class="logo-symbol">&lt;</span>
+                <span class="logo-text">Abhiram</span>
+                <span class="logo-symbol">&gt;</span>
+            </a>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="nav-menu-wrapper" id="nav-menu-wrapper">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-item"><a href="#certifications" class="nav-link">Certificates</a></li>
+                    <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Header Actions (Theme Switcher) -->
+            <div class="nav-actions">
+                <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle dark/light theme">
+                    <!-- Sun Icon (shown in dark mode) -->
+                    <svg class="theme-icon sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                        </path>
+                    </svg>
+                    <!-- Moon Icon (shown in light mode) -->
+                    <svg class="theme-icon moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 3a6.36 6.36 0 0 0-3.3 8.7 6.42 6.42 0 0 0 8.7 3.3A9.9 9.9 0 1 1 12 3Z"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-background-effects">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+                <div class="grid-overlay"></div>
+            </div>
+
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <span class="hero-badge reveal-item">Ready for Internships & Collaborations</span>
+                    <h1 class="hero-title reveal-item">
+                        Hi, I'm <span class="highlight-text gradient-1">Gogineni Abhiram</span>
+                    </h1>
+                    <h2 class="hero-subtitle reveal-item">
+                        I am a <span class="typing-text" id="typing-target"></span><span class="typing-cursor">|</span>
+                    </h2>
+                    <p class="hero-description reveal-item">
+                        B.Tech AIML student specializing in Data Analytics with Python & SQL.
+                        Passionate about extracting actionable insights from data, building interactive BI dashboards,
+                        and solving real-world business problems, actively seeking the Cognizant GenC Data Analyst role.
+                    </p>
+
+                    <div class="hero-cta-buttons reveal-item">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Get In Touch</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#resume" class="btn btn-outline">
+                            <span>View Resume</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials reveal-item">
+                        <a href="https://github.com/abhiram" target="_blank" rel="noopener noreferrer"
+                            class="social-link" aria-label="GitHub Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                                </path>
+                                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhiram" target="_blank"
+                            rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="mailto:abhiramgogineni437@gmail.com" class="social-link" aria-label="Send Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Animated Interactive Neural Network Design -->
+                <div class="hero-image-wrapper reveal-item">
+                    <div class="hero-illustration">
+                        <svg class="neural-net-svg" viewBox="0 0 400 400" width="100%" height="100%">
+                            <!-- Connecting Lines -->
+                            <g class="neural-lines" stroke="var(--primary)" stroke-width="1.5" opacity="0.3">
+                                <line x1="50" y1="120" x2="160" y2="80" />
+                                <line x1="50" y1="120" x2="160" y2="160" />
+                                <line x1="50" y1="200" x2="160" y2="80" />
+                                <line x1="50" y1="200" x2="160" y2="160" />
+                                <line x1="50" y1="200" x2="160" y2="240" />
+                                <line x1="50" y1="280" x2="160" y2="160" />
+                                <line x1="50" y1="280" x2="160" y2="240" />
+                                <line x1="50" y1="280" x2="160" y2="320" />
+
+                                <line x1="160" y1="80" x2="280" y2="120" stroke="var(--accent)" />
+                                <line x1="160" y1="80" x2="280" y2="200" stroke="var(--accent)" />
+                                <line x1="160" y1="160" x2="280" y2="120" stroke="var(--accent)" />
+                                <line x1="160" y1="160" x2="280" y2="200" stroke="var(--accent)" />
+                                <line x1="160" y1="160" x2="280" y2="280" stroke="var(--accent)" />
+                                <line x1="160" y1="240" x2="280" y2="200" stroke="var(--accent)" />
+                                <line x1="160" y1="240" x2="280" y2="280" stroke="var(--accent)" />
+                                <line x1="160" y1="320" x2="280" y2="280" stroke="var(--accent)" />
+
+                                <line x1="280" y1="120" x2="350" y2="160" stroke="var(--primary)" />
+                                <line x1="280" y1="200" x2="350" y2="200" stroke="var(--primary)" />
+                                <line x1="280" y1="280" x2="350" y2="240" stroke="var(--primary)" />
+                            </g>
+
+                            <!-- Nodes Group (Backing Glow Filters applied via CSS) -->
+                            <g class="neural-nodes">
+                                <!-- Input Layer -->
+                                <circle class="node pulse-node" cx="50" cy="120" r="10" fill="var(--primary)" />
+                                <circle class="node" cx="50" cy="200" r="10" fill="var(--primary)" />
+                                <circle class="node pulse-node" cx="50" cy="280" r="10" fill="var(--primary)" />
+
+                                <!-- Hidden Layer 1 -->
+                                <circle class="node pulse-node-delayed" cx="160" cy="80" r="8" fill="var(--accent)" />
+                                <circle class="node" cx="160" cy="160" r="8" fill="var(--accent)" />
+                                <circle class="node pulse-node" cx="160" cy="240" r="8" fill="var(--accent)" />
+                                <circle class="node pulse-node-delayed" cx="160" cy="320" r="8" fill="var(--accent)" />
+
+                                <!-- Hidden Layer 2 -->
+                                <circle class="node" cx="280" cy="120" r="8" fill="var(--accent-glow)" />
+                                <circle class="node pulse-node-delayed" cx="280" cy="200" r="8"
+                                    fill="var(--accent-glow)" />
+                                <circle class="node pulse-node" cx="280" cy="280" r="8" fill="var(--accent-glow)" />
+
+                                <!-- Output Layer -->
+                                <circle class="node pulse-node" cx="350" cy="160" r="12" fill="var(--primary)" />
+                                <circle class="node pulse-node-delayed" cx="350" cy="200" r="12" fill="var(--accent)" />
+                                <circle class="node" cx="350" cy="240" r="12" fill="var(--primary)" />
+                            </g>
+
+                            <!-- Node Text Labels -->
+                            <text x="50" y="95" fill="var(--text-secondary)" font-family="var(--font-mono)"
+                                font-size="10" text-anchor="middle">Input X₁</text>
+                            <text x="50" y="315" fill="var(--text-secondary)" font-family="var(--font-mono)"
+                                font-size="10" text-anchor="middle">Input X₂</text>
+                            <text x="350" y="140" fill="var(--text-secondary)" font-family="var(--font-mono)"
+                                font-size="10" text-anchor="middle">Prediction Y₁</text>
+                            <text x="350" y="275" fill="var(--text-secondary)" font-family="var(--font-mono)"
+                                font-size="10" text-anchor="middle">Prediction Y₂</text>
+
+                            <!-- Floating Data Packets -->
+                            <circle class="packet packet-1" r="4" fill="var(--accent)" />
+                            <circle class="packet packet-2" r="4" fill="var(--primary)" />
+                            <circle class="packet packet-3" r="4" fill="var(--accent)" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-down-wrapper">
+                <a href="#about" class="scroll-down-btn" aria-label="Scroll down to About Me">
+                    <span class="scroll-indicator-dot"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Introduction</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info-col reveal-item">
+                        <div class="glass-card about-bio-card">
+                            <h3 class="card-subtitle">Data Analytics Specialist</h3>
+                            <p class="bio-text">
+                                Pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Machine Learning
+                                at Narasaraopeta Engineering College. Dedicated student specializing in Data Analytics, Python scripting,
+                                and SQL database querying.
+                            </p>
+                            <p class="bio-text">
+                                Experienced in data cleaning, exploratory data analysis (EDA), and interactive data visualization using Power BI and Excel. Focuses on transforming raw business records into actionable KPI metrics to drive strategic decision-making, actively seeking the Cognizant GenC Data Analyst role.
+                            </p>
+
+                            <div class="bio-highlights">
+                                <div class="highlight-item">
+                                    <span class="highlight-number counter" data-target="8.8">0.0</span>
+                                    <span class="highlight-label">CGPA Academic Grade</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <span class="highlight-number counter" data-target="3">0</span>
+                                    <span class="highlight-label">Completed Projects</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <span class="highlight-number counter" data-target="3">0</span>
+                                    <span class="highlight-label">Certifications Obtained</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-details-col reveal-item">
+                        <div class="glass-card details-card">
+                            <h3 class="card-title-small">Education & Targets</h3>
+
+                            <ul class="details-list">
+                                <li>
+                                    <div class="details-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                            <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="details-content">
+                                        <h4>Current Studies</h4>
+                                        <p>B.Tech in Artificial Intelligence & Machine Learning (2023 - 2027)</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="details-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <polyline points="12 6 12 12 16 14"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="details-content">
+                                        <h4>Career Aspiration</h4>
+                                        <p>Cognizant GenC Data Analyst / Data Analyst</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="details-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polygon
+                                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                            </polygon>
+                                        </svg>
+                                    </div>
+                                    <div class="details-content">
+                                        <h4>Core Goals</h4>
+                                        <p>To clean, analyze, and visualize data using Python & SQL, delivering actionable business intelligence insights.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Proficiencies</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-hub-grid">
+                    <!-- Category 1: Programming Languages -->
+                    <div class="skill-3d-card reveal-item" data-category="programming" role="button"
+                        aria-expanded="false" tabindex="0">
+                        <div class="card-inner glass-card">
+                            <div class="card-header-main">
+                                <div class="skill-category-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="16 18 22 12 16 6"></polyline>
+                                        <polyline points="8 6 2 12 8 18"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="header-text">
+                                    <h3>Programming Languages</h3>
+                                    <span class="card-action-hint">Click to expand details</span>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="card-body-content">
+                                <div class="radar-chart-wrapper">
+                                    <svg class="skills-radar-svg" viewBox="0 0 120 120" width="120" height="120">
+                                        <!-- Concentric background diamonds for radar grid -->
+                                        <polygon class="radar-grid" points="60,10 110,60 60,110 10,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,22.5 97.5,60 60,97.5 22.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,35 85,60 60,85 35,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,47.5 72.5,60 60,72.5 47.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <!-- Axis lines -->
+                                        <line x1="60" y1="10" x2="60" y2="110" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <line x1="10" y1="60" x2="110" y2="60" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <!-- Axis Labels -->
+                                        <text x="60" y="8" text-anchor="middle" class="radar-label">Python</text>
+                                        <text x="113" y="62" text-anchor="start" class="radar-label">SQL</text>
+                                        <text x="60" y="117" text-anchor="middle" class="radar-label">Pandas</text>
+                                        <text x="7" y="62" text-anchor="end" class="radar-label">NumPy</text>
+                                        <!-- Radar Area Polygon -->
+                                        <polygon class="radar-area" data-points="60,15 97.5,60 60,100 17.5,60"
+                                            points="60,60 60,60 60,60 60,60" fill="var(--primary-glow)"
+                                            stroke="var(--primary)" stroke-width="1.5" />
+                                    </svg>
+                                </div>
+                                <div class="details-drawer-content">
+                                    <p class="domain-desc">Writing clean Python scripts and structured SQL queries to manipulate database records and clean datasets.</p>
+                                    <div class="skill-tags-flex">
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Python</span>
+                                            <span class="skill-badge-pct">92%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">SQL</span>
+                                            <span class="skill-badge-pct">88%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Pandas</span>
+                                            <span class="skill-badge-pct">90%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">NumPy</span>
+                                            <span class="skill-badge-pct">85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Data Analytics -->
+                    <div class="skill-3d-card reveal-item" data-category="analytics" role="button" aria-expanded="false"
+                        tabindex="0">
+                        <div class="card-inner glass-card">
+                            <div class="card-header-main">
+                                <div class="skill-category-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                                    </svg>
+                                </div>
+                                <div class="header-text">
+                                    <h3>Data Analytics</h3>
+                                    <span class="card-action-hint">Click to expand details</span>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="card-body-content">
+                                <div class="radar-chart-wrapper">
+                                    <svg class="skills-radar-svg" viewBox="0 0 120 120" width="120" height="120">
+                                        <polygon class="radar-grid" points="60,10 110,60 60,110 10,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,22.5 97.5,60 60,97.5 22.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,35 85,60 60,85 35,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,47.5 72.5,60 60,72.5 47.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <line x1="60" y1="10" x2="60" y2="110" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <line x1="10" y1="60" x2="110" y2="60" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <text x="60" y="8" text-anchor="middle" class="radar-label">Cleaning</text>
+                                        <text x="113" y="62" text-anchor="start" class="radar-label">EDA</text>
+                                        <text x="60" y="117" text-anchor="middle" class="radar-label">Stats</text>
+                                        <text x="7" y="62" text-anchor="end" class="radar-label">Reporting</text>
+                                        <polygon class="radar-area" data-points="60,16 100,60 60,101 22.5,60"
+                                            points="60,60 60,60 60,60 60,60" fill="var(--primary-glow)"
+                                            stroke="var(--primary)" stroke-width="1.5" />
+                                    </svg>
+                                </div>
+                                <div class="details-drawer-content">
+                                    <p class="domain-desc">Performing operations like data cleaning, exploratory data analysis (EDA), statistical validation, and automated reporting.</p>
+                                    <div class="skill-tags-flex">
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Data Cleaning</span>
+                                            <span class="skill-badge-pct">90%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">EDA</span>
+                                            <span class="skill-badge-pct">88%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Statistical Analysis</span>
+                                            <span class="skill-badge-pct">82%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Reporting</span>
+                                            <span class="skill-badge-pct">85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Tools & Platforms -->
+                    <div class="skill-3d-card reveal-item" data-category="tools" role="button" aria-expanded="false"
+                        tabindex="0">
+                        <div class="card-inner glass-card">
+                            <div class="card-header-main">
+                                <div class="skill-category-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                                        </path>
+                                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                    </svg>
+                                </div>
+                                <div class="header-text">
+                                    <h3>Tools & Platforms</h3>
+                                    <span class="card-action-hint">Click to expand details</span>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="card-body-content">
+                                <div class="radar-chart-wrapper">
+                                    <svg class="skills-radar-svg" viewBox="0 0 120 120" width="120" height="120">
+                                        <polygon class="radar-grid" points="60,10 110,60 60,110 10,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,22.5 97.5,60 60,97.5 22.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,35 85,60 60,85 35,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,47.5 72.5,60 60,72.5 47.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <line x1="60" y1="10" x2="60" y2="110" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <line x1="10" y1="60" x2="110" y2="60" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <text x="60" y="8" text-anchor="middle" class="radar-label">Power BI</text>
+                                        <text x="113" y="62" text-anchor="start" class="radar-label">Excel</text>
+                                        <text x="60" y="117" text-anchor="middle" class="radar-label">Jupyter</text>
+                                        <text x="7" y="62" text-anchor="end" class="radar-label">Git</text>
+                                        <polygon class="radar-area" data-points="60,15 100,60 60,102.5 20,60"
+                                            points="60,60 60,60 60,60 60,60" fill="var(--primary-glow)"
+                                            stroke="var(--primary)" stroke-width="1.5" />
+                                    </svg>
+                                </div>
+                                <div class="details-drawer-content">
+                                    <p class="domain-desc">Leveraging BI software, statistical spreadsheets, computing environments, and version control systems.</p>
+                                    <div class="skill-tags-flex">
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Power BI</span>
+                                            <span class="skill-badge-pct">88%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">MS Excel</span>
+                                            <span class="skill-badge-pct">85%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Jupyter Notebook</span>
+                                            <span class="skill-badge-pct">90%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Git & GitHub</span>
+                                            <span class="skill-badge-pct">85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Core Competencies -->
+                    <div class="skill-3d-card reveal-item" data-category="competencies" role="button" aria-expanded="false"
+                        tabindex="0">
+                        <div class="card-inner glass-card">
+                            <div class="card-header-main">
+                                <div class="skill-category-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                        </polygon>
+                                    </svg>
+                                </div>
+                                <div class="header-text">
+                                    <h3>Core Competencies</h3>
+                                    <span class="card-action-hint">Click to expand details</span>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="card-body-content">
+                                <div class="radar-chart-wrapper">
+                                    <svg class="skills-radar-svg" viewBox="0 0 120 120" width="120" height="120">
+                                        <polygon class="radar-grid" points="60,10 110,60 60,110 10,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,22.5 97.5,60 60,97.5 22.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,35 85,60 60,85 35,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <polygon class="radar-grid" points="60,47.5 72.5,60 60,72.5 47.5,60" fill="none"
+                                            stroke="var(--border-color)" stroke-width="1" />
+                                        <line x1="60" y1="10" x2="60" y2="110" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <line x1="10" y1="60" x2="110" y2="60" stroke="var(--border-color)"
+                                            stroke-width="0.5" />
+                                        <text x="60" y="8" text-anchor="middle" class="radar-label">Solving</text>
+                                        <text x="113" y="62" text-anchor="start" class="radar-label">Data Vis</text>
+                                        <text x="60" y="117" text-anchor="middle" class="radar-label">Business</text>
+                                        <text x="7" y="62" text-anchor="end" class="radar-label">Thinking</text>
+                                        <polygon class="radar-area" data-points="60,17.5 104,60 60,105 30,60"
+                                            points="60,60 60,60 60,60 60,60" fill="var(--primary-glow)"
+                                            stroke="var(--primary)" stroke-width="1.5" />
+                                    </svg>
+                                </div>
+                                <div class="details-drawer-content">
+                                    <p class="domain-desc">Applying analytical frameworks, business intuition, and data visualization strategies to solve modern industry problems.</p>
+                                    <div class="skill-tags-flex">
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Problem-Solving</span>
+                                            <span class="skill-badge-pct">92%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Data Visualization</span>
+                                            <span class="skill-badge-pct">88%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Business Understanding</span>
+                                            <span class="skill-badge-pct">85%</span>
+                                        </div>
+                                        <div class="skill-badge-tag">
+                                            <span class="skill-badge-name">Analytical Thinking</span>
+                                            <span class="skill-badge-pct">90%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Showcase</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Search & Filters Container -->
+                <div class="projects-controls glass-card reveal-item">
+                    <div class="search-box">
+                        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" id="project-search-input"
+                            placeholder="Search by tech or title (e.g. SQL, Dashboard, Pandas)..."
+                            aria-label="Search projects">
+                    </div>
+
+                    <div class="filter-buttons" role="group" aria-label="Filter Projects">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="python">Python</button>
+                        <button class="filter-btn" data-filter="powerbi">Power BI</button>
+                        <button class="filter-btn" data-filter="sql">SQL</button>
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid-container">
+
+                    <!-- Project 1: Sales Data Analysis Dashboard -->
+                    <div class="project-card-wrapper reveal-item" data-category="python">
+                        <article class="glass-card project-card">
+                            <div class="project-img-container">
+                                <!-- Abstract SVG Visual representing Sales Data Analysis -->
+                                <svg class="project-card-svg" viewBox="0 0 200 120" width="100%" height="100%">
+                                    <rect width="100%" height="100%" fill="#0f172a" />
+                                    <!-- Grid lines -->
+                                    <line x1="20" y1="100" x2="180" y2="100" stroke="#334155" stroke-width="1" />
+                                    <line x1="20" y1="20" x2="20" y2="100" stroke="#334155" stroke-width="1" />
+                                    <!-- Bar Chart -->
+                                    <rect x="40" y="50" width="18" height="50" fill="#10b981" rx="2" opacity="0.8" />
+                                    <rect x="70" y="30" width="18" height="70" fill="#10b981" rx="2" opacity="0.8" />
+                                    <rect x="100" y="60" width="18" height="40" fill="#06b6d4" rx="2" opacity="0.8" />
+                                    <rect x="130" y="40" width="18" height="60" fill="#06b6d4" rx="2" opacity="0.8" />
+                                    <rect x="160" y="25" width="18" height="75" fill="#10b981" rx="2" opacity="0.8" />
+                                    <!-- Trend Line -->
+                                    <path d="M 49 50 L 79 30 L 109 60 L 139 40 L 169 25" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <circle cx="169" cy="25" r="4" fill="#f59e0b" />
+                                    <text x="30" y="15" fill="#94a3b8" font-family="var(--font-mono)" font-size="8">50K+ Sales Records</text>
+                                </svg>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Sales Data Analysis Dashboard</h3>
+                                <p class="project-description">
+                                    Conducted extensive data cleaning, exploratory data analysis (EDA), and customer profiling on a large dataset of 50K+ sales records to extract revenue patterns and customer purchasing trends.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Pandas</span>
+                                    <span class="tech-tag">Matplotlib</span>
+                                    <span class="tech-tag">Jupyter</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/abhiram" target="_blank" rel="noopener noreferrer"
+                                        class="project-link-btn"
+                                        aria-label="GitHub Repository for Sales Data Analysis Dashboard">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                        Code
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 2: Employee Attrition Analysis -->
+                    <div class="project-card-wrapper reveal-item" data-category="powerbi">
+                        <article class="glass-card project-card">
+                            <div class="project-img-container">
+                                <!-- Abstract SVG Visual representing Attrition Indicators -->
+                                <svg class="project-card-svg" viewBox="0 0 200 120" width="100%" height="100%">
+                                    <rect width="100%" height="100%" fill="#111827" />
+                                    <!-- Gauge representation -->
+                                    <path d="M 60 80 A 40 40 0 0 1 140 80" fill="none" stroke="#374151" stroke-width="8" stroke-linecap="round" />
+                                    <path d="M 60 80 A 40 40 0 0 1 110 44" fill="none" stroke="#ef4444" stroke-width="8" stroke-linecap="round" />
+                                    <!-- Indicator needle -->
+                                    <line x1="100" y1="80" x2="110" y2="44" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+                                    <circle cx="100" cy="80" r="5" fill="#ffffff" />
+                                    <!-- Demographic bar comparison -->
+                                    <rect x="40" y="95" width="120" height="8" fill="#1f2937" rx="4" />
+                                    <rect x="40" y="95" width="80" height="8" fill="#06b6d4" rx="4" />
+                                    <text x="100" y="25" fill="#ef4444" font-family="var(--font-mono)" font-size="9" text-anchor="middle" font-weight="bold">Attrition: 16.2%</text>
+                                </svg>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Employee Attrition Analysis</h3>
+                                <p class="project-description">
+                                    Designed and constructed an interactive Power BI dashboard featuring critical HR attrition indicators. Identified key demographic patterns, tenure trends, and department stats to support retention strategies.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">Power BI</span>
+                                    <span class="tech-tag">Excel</span>
+                                    <span class="tech-tag">Data Modeling</span>
+                                    <span class="tech-tag">DAX</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/abhiram" target="_blank" rel="noopener noreferrer"
+                                        class="project-link-btn"
+                                        aria-label="GitHub Repository for Employee Attrition Analysis">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                        Code
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Project 3: Movie Database Insight Extraction -->
+                    <div class="project-card-wrapper reveal-item" data-category="sql">
+                        <article class="glass-card project-card">
+                            <div class="project-img-container">
+                                <!-- Abstract SVG Visual representing database schema -->
+                                <svg class="project-card-svg" viewBox="0 0 200 120" width="100%" height="100%">
+                                    <rect width="100%" height="100%" fill="#1f1d2b" />
+                                    <!-- SQL Database cylinders -->
+                                    <path d="M 70 30 C 70 24, 130 24, 130 30 C 130 36, 70 36, 70 30 Z" fill="#06b6d4" stroke="#0891b2" stroke-width="1" />
+                                    <path d="M 70 30 L 70 50 C 70 56, 130 56, 130 50 L 130 30" fill="none" stroke="#0891b2" stroke-width="1" />
+                                    
+                                    <path d="M 70 50 C 70 44, 130 44, 130 50 C 130 56, 70 56, 70 50 Z" fill="#06b6d4" stroke="#0891b2" stroke-width="1" />
+                                    <path d="M 70 50 L 70 70 C 70 76, 130 76, 130 70 L 130 50" fill="none" stroke="#0891b2" stroke-width="1" />
+                                    
+                                    <path d="M 70 70 C 70 64, 130 64, 130 70 C 130 76, 70 76, 70 70 Z" fill="#06b6d4" stroke="#0891b2" stroke-width="1" />
+                                    <path d="M 70 70 L 70 90 C 70 96, 130 96, 130 90 L 130 70" fill="none" stroke="#0891b2" stroke-width="1" />
+                                    
+                                    <!-- Query selection arrow -->
+                                    <path d="M 140 40 L 165 60 L 140 80" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <text x="100" y="110" fill="#94a3b8" font-family="var(--font-mono)" font-size="8" text-anchor="middle">SELECT * FROM movies WHERE rating > 8.0</text>
+                                </svg>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Movie Database Insight Extraction</h3>
+                                <p class="project-description">
+                                    Wrote and optimized SQL queries to query a database of 10K+ movies. Leveraged joins, subqueries, grouping, and filter clauses to extract complex trends on movie ratings, box office collections, and genres.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">SQL</span>
+                                    <span class="tech-tag">Database Joins</span>
+                                    <span class="tech-tag">Data Aggregation</span>
+                                    <span class="tech-tag">Query Optimization</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/abhiram" target="_blank" rel="noopener noreferrer"
+                                        class="project-link-btn"
+                                        aria-label="GitHub Repository for Movie Database Insight Extraction">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                        Code
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Education & Timeline</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 - 2027</div>
+                        <div class="glass-card timeline-card">
+                            <span class="timeline-badge">Undergraduate Degree</span>
+                            <h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+                            <h4 class="timeline-institution">Narasaraopeta Engineering College (Affiliated to JNTU Kakinada)</h4>
+                            <p class="timeline-description">
+                                Focusing on data structures, database management systems, exploratory data analytics, machine learning algorithms, and Python programming.
+                            </p>
+                            <div class="timeline-footer">
+                                <span class="timeline-grade">CGPA: <strong>8.8 / 10.0</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Certification 1 -->
+                    <div class="glass-card cert-card reveal-item">
+                        <div class="cert-icon-wrapper">
+                            <!-- Course provider visual icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--primary)" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z">
+                                </path>
+                                <path d="M8 12l3 3 5-5"></path>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-name">Google Data Analytics</h3>
+                            <p class="cert-org">Coursera</p>
+                            <p class="cert-date">In Progress / Completed</p>
+                            <a href="https://coursera.org" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-small" aria-label="Verify Google Data Analytics Certificate">
+                                <span>Verify</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Certification 2 -->
+                    <div class="glass-card cert-card reveal-item">
+                        <div class="cert-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--accent)" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z">
+                                </path>
+                                <path d="M8 12l3 3 5-5"></path>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-name">Python for Data Science</h3>
+                            <p class="cert-org">Udemy / Coursera</p>
+                            <p class="cert-date">Issued 2024</p>
+                            <a href="https://coursera.org" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-small" aria-label="Verify Python Certificate">
+                                <span>Verify</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Certification 3 -->
+                    <div class="glass-card cert-card reveal-item">
+                        <div class="cert-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--primary)" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z">
+                                </path>
+                                <path d="M8 12l3 3 5-5"></path>
+                            </svg>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-name">SQL for Data Analysis</h3>
+                            <p class="cert-org">HackerRank / Coursera</p>
+                            <p class="cert-date">Issued 2024</p>
+                            <a href="https://hackerrank.com" target="_blank" rel="noopener noreferrer" class="btn btn-small"
+                                aria-label="Verify SQL Certificate">
+                                <span>Verify</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Recognition</span>
+                    <h2 class="section-title">Key Achievements</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="glass-card achievement-card reveal-item">
+                        <div class="achievement-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--primary)" stroke-width="2">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <h3>Academic Analytics Top Performer</h3>
+                        <p class="achievement-desc">
+                            Recognized as a top performer in undergraduate database and analytics mini-projects for data modeling and aggregation.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="glass-card achievement-card reveal-item">
+                        <div class="achievement-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--accent)" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+                                <path d="M8 12l3 3 5-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Dataset Portfolios</h3>
+                        <p class="achievement-desc">
+                            Completed multiple end-to-end dataset cleaning and exploratory reporting pipelines covering retail sales and employee metrics.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="glass-card achievement-card reveal-item">
+                        <div class="achievement-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--primary)" stroke-width="2">
+                                <path
+                                    d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a4 4 0 0 0-4 4v5c0 2.2 1.8 4 4 4s4-1.8 4-4V6a4 4 0 0 0-4-4z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Analytical Problem Solver</h3>
+                        <p class="achievement-desc">
+                            Recognized for strong analytical thinking and dashboard speed during college-level hackathons and data modeling reviews.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Curriculum Vitae</span>
+                    <h2 class="section-title">My Resume</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="resume-container reveal-item">
+                    <div class="glass-card resume-card">
+                        <div class="resume-preview-header">
+                            <div class="preview-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="preview-title">Abhiram_Gogineni_Resume.txt</span>
+                        </div>
+
+                        <div class="resume-preview-body">
+                            <!-- Minimalist CSS Render of a resume sheet to make it look premium -->
+                            <div class="resume-sheet">
+                                <div class="sheet-header">
+                                    <h3>Gogineni Abhiram</h3>
+                                    <p>AIML B.Tech Student | abhiramgogineni437@gmail.com | +91 97045 09845</p>
+                                </div>
+                                <div class="sheet-section">
+                                    <h4>Education</h4>
+                                    <div class="sheet-item">
+                                        <div class="sheet-item-title"><strong>B.Tech in Artificial Intelligence &
+                                                Machine Learning</strong><span>2023 - 2027</span></div>
+                                        <p>Narasaraopeta Engineering College, Affiliated to JNTU Kakinada | CGPA: 8.8/10.0</p>
+                                    </div>
+                                </div>
+                                <div class="sheet-section">
+                                    <h4>Technical Core</h4>
+                                    <p><strong>Languages:</strong> Python, SQL</p>
+                                    <p><strong>Analytics:</strong> Data Cleaning, EDA, Stats, Reporting</p>
+                                    <p><strong>Tools:</strong> Power BI, MS Excel, Jupyter, Git</p>
+                                </div>
+                                <div class="sheet-section">
+                                    <h4>Key Projects</h4>
+                                    <div class="sheet-item">
+                                        <div class="sheet-item-title"><strong>Sales Data Analysis Dashboard</strong><span>2024</span></div>
+                                        <p>Conducted data cleaning, EDA, and customer profiling on 50K+ sales records using Python.</p>
+                                    </div>
+                                    <div class="sheet-item">
+                                        <div class="sheet-item-title"><strong>Employee Attrition Analysis</strong><span>2024</span></div>
+                                        <p>Designed a Power BI dashboard mapping HR demographic retention trends and KPIs.</p>
+                                    </div>
+                                    <div class="sheet-item">
+                                        <div class="sheet-item-title"><strong>Movie Database Insight Extraction</strong><span>2024</span></div>
+                                        <p>Queried a 10K+ movie database with optimized SQL joins and groupings.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resume-actions">
+                            <a href="#" download="Abhiram_Gogineni_Resume.txt" class="btn btn-primary"
+                                 id="download-resume-btn">
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                     fill="none" stroke="currentColor" stroke-width="2">
+                                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                     <polyline points="7 10 12 15 17 10"></polyline>
+                                     <line x1="12" y1="15" x2="12" y2="3"></line>
+                                 </svg>
+                                 <span>Download Resume</span>
+                             </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info Column -->
+                    <div class="contact-info-col reveal-item">
+                        <div class="glass-card contact-info-card">
+                            <h3>Let's Collaborate</h3>
+                            <p class="contact-subtitle-text">
+                                Have an internship opening, a research project idea, or just want to discuss deep
+                                learning? Drop a message!
+                            </p>
+
+                            <ul class="contact-details-list">
+                                <li>
+                                    <div class="contact-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                            <path
+                                                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                            </path>
+                                            <polyline points="22,6 12,13 2,6"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="contact-content">
+                                        <h4>Email</h4>
+                                        <a href="mailto:abhiramgogineni437@gmail.com">abhiramgogineni437@gmail.com</a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="contact-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                            <path
+                                                d="M12 2a8 8 0 0 0-8 8c0 1.5.4 3 1.2 4.3L12 22l6.8-7.7c.8-1.3 1.2-2.8 1.2-4.3a8 8 0 0 0-8-8z">
+                                            </path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="contact-content">
+                                        <h4>Location</h4>
+                                        <p>Guntur,Andhra pradesh, India</p>
+                                    </div>
+                                </li>
+                                 <li>
+                                     <div class="contact-icon">
+                                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                             viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                             <path
+                                                 d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                             </path>
+                                             <rect x="2" y="9" width="4" height="12"></rect>
+                                             <circle cx="4" cy="4" r="2"></circle>
+                                         </svg>
+                                     </div>
+                                     <div class="contact-content">
+                                         <h4>LinkedIn</h4>
+                                         <a href="https://www.linkedin.com/in/abhiram" target="_blank"
+                                             rel="noopener noreferrer">linkedin.com/in/abhiram</a>
+                                     </div>
+                                 </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Form Column -->
+                    <div class="contact-form-col reveal-item">
+                        <form id="portfolio-contact-form" class="glass-card contact-form" novalidate>
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="form-name">Name <span class="required">*</span></label>
+                                    <input type="text" id="form-name" name="name" placeholder="Your full name" required>
+                                    <span class="error-msg" id="name-error">Please enter your name</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Email <span class="required">*</span></label>
+                                    <input type="email" id="form-email" name="email" placeholder="Your email address"
+                                        required>
+                                    <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subject <span class="required">*</span></label>
+                                <input type="text" id="form-subject" name="subject" placeholder="What is this about?"
+                                    required>
+                                <span class="error-msg" id="subject-error">Subject cannot be empty</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message <span class="required">*</span></label>
+                                <textarea id="form-message" name="message" rows="5" placeholder="Your message here..."
+                                    required></textarea>
+                                <span class="error-msg" id="message-error">Message cannot be empty</span>
+                            </div>
+
+                            <!-- Success/Failure Feedback Banner -->
+                            <div id="form-feedback-banner" class="form-feedback-banner"></div>
+
+                            <button type="submit" id="form-submit-btn" class="btn btn-primary btn-full">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bar">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p class="copyright-text">&copy; 2026 Gogineni Abhiram. Designed from scratch with Vanilla HTML, CSS &
+                    JS.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about" class="footer-link">About</a>
+                <a href="#projects" class="footer-link">Projects</a>
+                <a href="#resume" class="footer-link">Resume</a>
+                <a href="#contact" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/abhiram" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                        </path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg></a>
+                <a href="https://www.linkedin.com/in/abhiram" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
